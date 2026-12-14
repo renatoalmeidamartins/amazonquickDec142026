@@ -15,3 +15,8 @@
     - [Descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics)
     - [Prescriptive analytics](https://en.wikipedia.org/wiki/Prescriptive_analytics)
     - [Predictive analytics](https://en.wikipedia.org/wiki/Predictive_analytics)
+- What is series from AWS:
+    - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
+    - [What Is Agentic AI?](https://aws.amazon.com/what-is/agentic-ai/)
+    - [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
+
