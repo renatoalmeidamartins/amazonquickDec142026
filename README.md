@@ -4,6 +4,9 @@
 - [Books and labs](https://us-east-1.student.classrooms.aws.training/class/ilt%23gTpo51P4KX9AcYzKRv6ygs)
 - Survey can be filled from [myclass](https://myclass.skillbuilder.aws). The class will appear in the "Past classes" section. Survey and certificate download can be done from there.
 
+## My contact details
+- [LinkedIn profile](https://www.linkedin.com/in/renatodealmeidamartins)
+- renatoalmeidamartins@gmail.com
 ## Content links
 - Interesting books on Data story telling
   - By Edward Tufte
