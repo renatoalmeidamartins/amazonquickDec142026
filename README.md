@@ -19,4 +19,7 @@
     - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
     - [What Is Agentic AI?](https://aws.amazon.com/what-is/agentic-ai/)
     - [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
+- [ReAct: Synergizing Reasoning and Acting in Language Models](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/)
+- [Nova Act Playground](https://nova.amazon.com/act?tab=playground) - besides the playground, there is also an SDK available at this page
+- [Strands agents SDK quickstart](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/)
 
