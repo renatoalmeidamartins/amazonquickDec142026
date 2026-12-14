@@ -25,3 +25,7 @@
 - [Working with AWS Quick Sight Topics](https://docs.aws.amazon.com/quick/latest/userguide/topics.html)
 - [TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 - Quick: [Supported connector types and available tools](https://docs.aws.amazon.com/quick/latest/userguide/action-connector-apis-supported-types.html)
+- SPICE management
+    - [Data source quotas](https://docs.aws.amazon.com/quick/latest/userguide/data-source-limits.html)
+    - [Amazon QuickSight supports 2B row SPICE dataset](https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-quicksight-2b-row-spice-dataset/)
+    - [Best practices for AWS Quick Sight SPICE and direct query mode](https://aws.amazon.com/blogs/business-intelligence/best-practices-for-amazon-quicksight-spice-and-direct-query-mode/)
