@@ -1,0 +1,12 @@
+Workshop Login Details
+========================
+OpenAPI Configuration:
+- Base URL: https://l0fpyltbzb.execute-api.us-west-2.amazonaws.com/prod/
+- Client ID: 65hq2uo91re6qda4c61ijrpab
+- Client Secret: 14o6b5o38bbvcsnebch8kli2tnds9h1scp2aan1adm0887i03rmu
+- Token URL: https://workshop-hr-355757260671.auth.us-west-2.amazoncognito.com/oauth2/token
+- Authorization URL: https://workshop-hr-355757260671.auth.us-west-2.amazoncognito.com/oauth2/authorize
+
+Test Credentials:
+- Username: akua_mansa@anycompany.com
+- Password: lbz[EszoX4Y9>PM7
