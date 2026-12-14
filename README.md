@@ -29,3 +29,8 @@
     - [Data source quotas](https://docs.aws.amazon.com/quick/latest/userguide/data-source-limits.html)
     - [Amazon QuickSight supports 2B row SPICE dataset](https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-quicksight-2b-row-spice-dataset/)
     - [Best practices for AWS Quick Sight SPICE and direct query mode](https://aws.amazon.com/blogs/business-intelligence/best-practices-for-amazon-quicksight-spice-and-direct-query-mode/)
+- [Refreshing data](https://docs.aws.amazon.com/quick/latest/userguide/refreshing-imported-data.html), pay attention to the ability of doing incremental refreshes
+- [https://aws.amazon.com/quick/quicksight/gallery/](https://aws.amazon.com/quick/quicksight/gallery/)
+- Using templates in QuickSight
+    - [AWS doc on the API for QuickSight templates](https://docs.aws.amazon.com/quicksight/latest/APIReference/API_Template.html)
+    - Non-AWS doc, showing end-to-end creation of a dashboard and reusing it as a template: [Reuse dashboards with Amazon QuickSight templates](https://chaosgears.com/blog/reusing-bi-dashboards-with-amazon-quicksight-templates)
