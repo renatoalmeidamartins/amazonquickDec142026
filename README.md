@@ -19,6 +19,7 @@
     - [What is Prompt Engineering?](https://aws.amazon.com/what-is/prompt-engineering/)
     - [What Is Agentic AI?](https://aws.amazon.com/what-is/agentic-ai/)
     - [What are Transformers in Artificial Intelligence?](https://aws.amazon.com/what-is/transformers-in-artificial-intelligence/)
+    - [What is RAG (Retrieval-Augmented Generation)?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 - [ReAct: Synergizing Reasoning and Acting in Language Models](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/)
 - [Nova Act Playground](https://nova.amazon.com/act?tab=playground) - besides the playground, there is also an SDK available at this page
 - [Strands agents SDK quickstart](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/)
@@ -34,3 +35,4 @@
 - Using templates in QuickSight
     - [AWS doc on the API for QuickSight templates](https://docs.aws.amazon.com/quicksight/latest/APIReference/API_Template.html)
     - Non-AWS doc, showing end-to-end creation of a dashboard and reusing it as a template: [Reuse dashboards with Amazon QuickSight templates](https://chaosgears.com/blog/reusing-bi-dashboards-with-amazon-quicksight-templates)
+- [Expanded feature support in the data preparation experience](https://docs.aws.amazon.com/quick/latest/userguide/unsupported-features.html) - this lists what can be done on the new experience. Specifically, to change to geospatial data, it can be done in the new version (using the output tab)
