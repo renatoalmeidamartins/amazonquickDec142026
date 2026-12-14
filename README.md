@@ -40,3 +40,4 @@
 - Prompt engineering ideas
     - Bedrock's documentation on: [Design a prompt](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html)
     - [Implementing advanced prompt engineering with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/implementing-advanced-prompt-engineering-with-amazon-bedrock/)
+- [Choosing between Quick Flows and Quick Automate](https://docs.aws.amazon.com/quick/latest/userguide/using-amazon-quick-automate.html#flows-vs-automate)
