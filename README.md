@@ -36,3 +36,7 @@
     - [AWS doc on the API for QuickSight templates](https://docs.aws.amazon.com/quicksight/latest/APIReference/API_Template.html)
     - Non-AWS doc, showing end-to-end creation of a dashboard and reusing it as a template: [Reuse dashboards with Amazon QuickSight templates](https://chaosgears.com/blog/reusing-bi-dashboards-with-amazon-quicksight-templates)
 - [Expanded feature support in the data preparation experience](https://docs.aws.amazon.com/quick/latest/userguide/unsupported-features.html) - this lists what can be done on the new experience. Specifically, to change to geospatial data, it can be done in the new version (using the output tab)
+- [Working with agents](https://docs.aws.amazon.com/quick/latest/userguide/working-with-agents.html)
+- Prompt engineering ideas
+    - Bedrock's documentation on: [Design a prompt](https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html)
+    - [Implementing advanced prompt engineering with Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/implementing-advanced-prompt-engineering-with-amazon-bedrock/)
