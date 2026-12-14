@@ -22,4 +22,6 @@
 - [ReAct: Synergizing Reasoning and Acting in Language Models](https://research.google/blog/react-synergizing-reasoning-and-acting-in-language-models/)
 - [Nova Act Playground](https://nova.amazon.com/act?tab=playground) - besides the playground, there is also an SDK available at this page
 - [Strands agents SDK quickstart](https://strandsagents.com/docs/user-guide/sdk/quickstart/python/)
-
+- [Working with AWS Quick Sight Topics](https://docs.aws.amazon.com/quick/latest/userguide/topics.html)
+- [TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+- Quick: [Supported connector types and available tools](https://docs.aws.amazon.com/quick/latest/userguide/action-connector-apis-supported-types.html)
