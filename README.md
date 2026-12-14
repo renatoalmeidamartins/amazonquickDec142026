@@ -11,4 +11,7 @@
     - [Beautiful Evidence](https://www.amazon.com/Beautiful-Evidence-Edward-R-Tufte/dp/0961392177/)
   - By Cole Nussbaumer Knaffic: [Storytelling with Data: A Data Visualization Guide for Business Professionals](https://www.amazon.com/dp/1119002257/)
   - By Stephen Few: [Information Dashboard Design: Displaying Data for At-a-Glance Monitoring](https://www.amazon.com/dp/1938377001/)
-  - 
+  - Types of analytics:
+    - [Descriptive statistics](https://en.wikipedia.org/wiki/Descriptive_statistics)
+    - [Prescriptive analytics](https://en.wikipedia.org/wiki/Prescriptive_analytics)
+    - [Predictive analytics](https://en.wikipedia.org/wiki/Predictive_analytics)
