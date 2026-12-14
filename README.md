@@ -1,1 +1,14 @@
 # amazonquickDec142026
+
+## Access to books, survey and labs
+- [Books and labs](https://us-east-1.student.classrooms.aws.training/class/ilt%23gTpo51P4KX9AcYzKRv6ygs)
+- Survey can be filled from [myclass](https://myclass.skillbuilder.aws). The class will appear in the "Past classes" section. Survey and certificate download can be done from there.
+
+## Content links
+- Interesting books on Data story telling
+  - By Edward Tufte
+    - [The Visual Display of Quantitative Information, 2nd Ed.](https://www.amazon.com/Visual-Display-Quantitative-Information/dp/0961392142/)
+    - [Beautiful Evidence](https://www.amazon.com/Beautiful-Evidence-Edward-R-Tufte/dp/0961392177/)
+  - By Cole Nussbaumer Knaffic: [Storytelling with Data: A Data Visualization Guide for Business Professionals](https://www.amazon.com/dp/1119002257/)
+  - By Stephen Few: [Information Dashboard Design: Displaying Data for At-a-Glance Monitoring](https://www.amazon.com/dp/1938377001/)
+  - 
